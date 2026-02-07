@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer components {
+    .input-dark {
+        @apply w-full px-3 py-2 rounded-lg bg-black border border-zinc-700 text-shadow-blue-950 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-white/40 transition;
+    }
+
+    .label-dark {
+        @apply block mb-1 text-sm font-medium text-zinc-300;
+    }
+}
